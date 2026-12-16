@@ -1,0 +1,6 @@
+# Runtime dependencies. Tested with the versions in the comments.
+streamlit>=1.45,<2        # tested 1.68.0 (needs dataframe/plotly on_select support)
+plotly>=5.20,<8           # tested 7.2.0
+ase>=3.23,<4              # tested 3.30.0 (used for symbol table cross-checks in tests and element data)
+numpy>=1.26,<3            # tested 2.5.5
+pandas>=2.1,<4            # tested 3.1.2

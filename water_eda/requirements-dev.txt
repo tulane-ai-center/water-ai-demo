@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8,<11             # tested 9.2.0
+pyflakes>=3               # optional lint
